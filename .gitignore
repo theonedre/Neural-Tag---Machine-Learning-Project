@@ -1,0 +1,16 @@
+# Model checkpoints are downloaded at runtime from Google Drive, not committed.
+# See WEIGHTS_SETUP.md. If you switch to committing the checkpoint instead,
+# delete the two lines below first.
+*.pt
+*.pth
+
+# Data is generated or downloaded at runtime
+data/
+neural_tag/
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/

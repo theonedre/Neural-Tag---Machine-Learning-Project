@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-08-12T00:41:15.517286+00:00",
+  "seed": 42,
+  "device": "cuda",
+  "fast_mode": false,
+  "epochs": 8,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "confidence_threshold": 0.8,
+  "segmentation_target_height": 220,
+  "synthetic_eval_count": 240,
+  "policy_source": "synthetic_eval",
+  "model_weights": "/content/neural_tag/models/neural_tag_cnn.pt",
+  "trainable_parameters": 1708004,
+  "outputs": [
+    "business_threshold_costs.csv",
+    "character_metrics.json",
+    "confusion_matrix.png",
+    "environment.txt",
+    "plate_metrics_by_condition.csv",
+    "plate_metrics_by_source.csv",
+    "plate_results.csv",
+    "requirements.txt",
+    "threshold_policy_by_source.csv",
+    "threshold_policy_selected.csv",
+    "threshold_tradeoff.png"
+  ]
+}

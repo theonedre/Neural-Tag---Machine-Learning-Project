@@ -1,0 +1,12 @@
+# Environment of the measured run (Google Colab, GPU runtime)
+Python==3.12.13
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.0.2
+pandas==2.2.2
+matplotlib==3.10.0
+scikit-learn==1.6.1
+opencv-python-headless==4.14.0.94
+Pillow==11.3.0
+gradio==6.20.0
+gdown==5.2.2

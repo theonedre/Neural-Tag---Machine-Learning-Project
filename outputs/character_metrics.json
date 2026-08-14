@@ -1,0 +1,9 @@
+{
+  "held_out_emnist_character_accuracy": 0.906338,
+  "held_out_emnist_loss": 0.2468,
+  "test_samples": 116323,
+  "num_classes": 36,
+  "class_names": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "train_samples": 628139,
+  "validation_samples": 69793
+}

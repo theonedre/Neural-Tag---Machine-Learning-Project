@@ -1,0 +1,24 @@
+# NeuralTag — dependencies for the plate-reading prototype
+#
+# Install with:  pip install -r requirements.txt
+#
+# NOTE ON TORCH: the measured run used torch 2.11.0+cu128 (a CUDA build supplied
+# by Google Colab). We pin plain `torch` here so this file also installs cleanly
+# on CPU-only machines. The exact versions from the measured run are recorded in
+# outputs/environment.txt. Results are reproducible on CPU; only speed differs.
+
+torch>=2.0
+torchvision>=0.15
+
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+Pillow>=10.0
+opencv-python-headless>=4.10,<5
+
+gradio>=5,<7
+gdown>=5.2,<6
+
+# Only needed to run the notebook outside Colab
+notebook>=7.0

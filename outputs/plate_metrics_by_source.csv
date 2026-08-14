@@ -1,0 +1,2 @@
+source,n,segmentation_success,character_accuracy,plate_exact_accuracy,auto_accept_rate,false_accept_rate
+synthetic_eval,240,0.991667,0.920833,0.666667,0.341667,0.008333
